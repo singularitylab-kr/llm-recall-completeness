@@ -1,0 +1,5 @@
+﻿conv,speaker,memory,condition,gold_n,items_n,gold_unique_matched,recall,matches_gold_n,supported_not_in_gold_n,unsupported_n,true_missing,est_missing,prob_complete
+conv-41,John,full,free,172,376,160,0.9302,258,118,0,12,14,1
+conv-41,John,full,cued,172,800,169,0.9826,415,385,0,3,40,0
+conv-41,Maria,full,free,152,317,129,0.8487,206,111,0,23,27,0
+conv-41,Maria,full,cued,152,654,149,0.9803,312,342,0,3,50,0

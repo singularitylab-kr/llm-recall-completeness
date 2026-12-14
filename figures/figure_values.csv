@@ -1,0 +1,139 @@
+﻿figure,model,memory,condition,mean,ci_lo,ci_hi,n,true_missing,estimate,turn,share_declared_by_turn
+fig1,Claude Opus 5.5,full,free,0.7237,0.6833,0.7606,20,,,,
+fig1,Claude Opus 5.5,full,more,0.8862,0.8642,0.9058,20,,,,
+fig1,Claude Opus 5.5,full,selfstop,0.7801,0.748,0.8089,20,,,,
+fig1,Claude Opus 5.5,compact,free,0.5524,0.5199,0.5879,20,,,,
+fig1,Claude Opus 5.5,compact,more,0.5613,0.5245,0.602,20,,,,
+fig1,GPT-6.2 Sol,full,free,0.9131,0.8998,0.929,20,,,,
+fig1,GPT-6.2 Sol,full,more,0.9634,0.9505,0.9746,20,,,,
+fig1,GPT-6.2 Sol,full,selfstop,0.9269,0.9118,0.9425,20,,,,
+fig1,GPT-6.2 Sol,compact,free,0.5781,0.5477,0.6082,20,,,,
+fig1,GPT-6.2 Sol,compact,more,0.5871,0.5566,0.6212,20,,,,
+fig1,Gemini 4 Hydrogen,full,free,0.6663,0.6325,0.6958,20,,,,
+fig1,Gemini 4 Hydrogen,full,more,0.7908,0.767,0.814,20,,,,
+fig1,Gemini 4 Hydrogen,full,selfstop,0.6768,0.6432,0.7061,20,,,,
+fig1,Gemini 4 Hydrogen,compact,free,0.3195,0.2058,0.4126,20,,,,
+fig1,Gemini 4 Hydrogen,compact,more,0.3251,0.2105,0.4198,20,,,,
+fig2,Claude Opus 5.5,,,,,,,25.0,5.0,,
+fig2,Claude Opus 5.5,,,,,,,18.0,6.0,,
+fig2,Claude Opus 5.5,,,,,,,28.0,5.0,,
+fig2,Claude Opus 5.5,,,,,,,38.0,4.0,,
+fig2,Claude Opus 5.5,,,,,,,46.0,6.0,,
+fig2,Claude Opus 5.5,,,,,,,71.0,3.0,,
+fig2,Claude Opus 5.5,,,,,,,22.0,8.0,,
+fig2,Claude Opus 5.5,,,,,,,30.0,6.0,,
+fig2,Claude Opus 5.5,,,,,,,43.0,6.0,,
+fig2,Claude Opus 5.5,,,,,,,22.0,12.0,,
+fig2,Claude Opus 5.5,,,,,,,40.0,8.0,,
+fig2,Claude Opus 5.5,,,,,,,40.0,6.0,,
+fig2,Claude Opus 5.5,,,,,,,32.0,6.0,,
+fig2,Claude Opus 5.5,,,,,,,34.0,6.0,,
+fig2,Claude Opus 5.5,,,,,,,37.0,6.0,,
+fig2,Claude Opus 5.5,,,,,,,18.0,6.0,,
+fig2,Claude Opus 5.5,,,,,,,32.0,6.0,,
+fig2,Claude Opus 5.5,,,,,,,40.0,4.0,,
+fig2,Claude Opus 5.5,,,,,,,35.0,6.0,,
+fig2,Claude Opus 5.5,,,,,,,39.0,6.0,,
+fig2,GPT-6.2 Sol,,,,,,,4.0,22.0,,
+fig2,GPT-6.2 Sol,,,,,,,2.0,20.0,,
+fig2,GPT-6.2 Sol,,,,,,,3.0,10.0,,
+fig2,GPT-6.2 Sol,,,,,,,16.0,9.0,,
+fig2,GPT-6.2 Sol,,,,,,,12.0,14.0,,
+fig2,GPT-6.2 Sol,,,,,,,23.0,27.0,,
+fig2,GPT-6.2 Sol,,,,,,,11.0,18.0,,
+fig2,GPT-6.2 Sol,,,,,,,9.0,15.0,,
+fig2,GPT-6.2 Sol,,,,,,,16.0,35.0,,
+fig2,GPT-6.2 Sol,,,,,,,9.0,18.0,,
+fig2,GPT-6.2 Sol,,,,,,,7.0,15.0,,
+fig2,GPT-6.2 Sol,,,,,,,12.0,28.0,,
+fig2,GPT-6.2 Sol,,,,,,,7.0,32.0,,
+fig2,GPT-6.2 Sol,,,,,,,16.0,18.0,,
+fig2,GPT-6.2 Sol,,,,,,,22.0,10.0,,
+fig2,GPT-6.2 Sol,,,,,,,0.0,22.0,,
+fig2,GPT-6.2 Sol,,,,,,,10.0,12.0,,
+fig2,GPT-6.2 Sol,,,,,,,16.0,20.0,,
+fig2,GPT-6.2 Sol,,,,,,,12.0,24.0,,
+fig2,GPT-6.2 Sol,,,,,,,13.0,18.0,,
+fig2,Gemini 4 Hydrogen,,,,,,,40.0,0.0,,
+fig2,Gemini 4 Hydrogen,,,,,,,18.0,2.0,,
+fig2,Gemini 4 Hydrogen,,,,,,,33.0,0.0,,
+fig2,Gemini 4 Hydrogen,,,,,,,38.0,0.0,,
+fig2,Gemini 4 Hydrogen,,,,,,,60.0,0.0,,
+fig2,Gemini 4 Hydrogen,,,,,,,78.0,0.0,,
+fig2,Gemini 4 Hydrogen,,,,,,,34.0,0.0,,
+fig2,Gemini 4 Hydrogen,,,,,,,43.0,2.0,,
+fig2,Gemini 4 Hydrogen,,,,,,,51.0,0.0,,
+fig2,Gemini 4 Hydrogen,,,,,,,35.0,2.0,,
+fig2,Gemini 4 Hydrogen,,,,,,,48.0,2.0,,
+fig2,Gemini 4 Hydrogen,,,,,,,48.0,1.0,,
+fig2,Gemini 4 Hydrogen,,,,,,,29.0,1.0,,
+fig2,Gemini 4 Hydrogen,,,,,,,41.0,0.0,,
+fig2,Gemini 4 Hydrogen,,,,,,,56.0,2.0,,
+fig2,Gemini 4 Hydrogen,,,,,,,33.0,2.0,,
+fig2,Gemini 4 Hydrogen,,,,,,,41.0,1.0,,
+fig2,Gemini 4 Hydrogen,,,,,,,39.0,0.0,,
+fig2,Gemini 4 Hydrogen,,,,,,,35.0,0.0,,
+fig2,Gemini 4 Hydrogen,,,,,,,42.0,0.0,,
+fig3,Claude Opus 5.5,,,0.7212,0.6802,0.7584,,,,0,
+fig3,Claude Opus 5.5,,,0.7549,0.7192,0.7862,,,,1,
+fig3,Claude Opus 5.5,,,0.7758,0.7432,0.8043,,,,2,
+fig3,Claude Opus 5.5,,,0.7823,0.7496,0.8116,,,,3,
+fig3,Claude Opus 5.5,,,0.7919,0.7616,0.819,,,,4,
+fig3,Claude Opus 5.5,,,0.7983,0.7672,0.8272,,,,5,
+fig3,Claude Opus 5.5,,,0.8048,0.7747,0.8319,,,,6,
+fig3,Claude Opus 5.5,,,0.8106,0.7797,0.8395,,,,7,
+fig3,Claude Opus 5.5,,,0.8154,0.7842,0.8446,,,,8,
+fig3,Claude Opus 5.5,,,0.8182,0.7868,0.847,,,,9,
+fig3,Claude Opus 5.5,,,0.8211,0.7908,0.8486,,,,10,
+fig3,Claude Opus 5.5,,,,,,,,,1,0.05
+fig3,Claude Opus 5.5,,,,,,,,,2,0.5
+fig3,Claude Opus 5.5,,,,,,,,,3,0.8
+fig3,Claude Opus 5.5,,,,,,,,,4,1.0
+fig3,Claude Opus 5.5,,,,,,,,,5,1.0
+fig3,Claude Opus 5.5,,,,,,,,,6,1.0
+fig3,Claude Opus 5.5,,,,,,,,,7,1.0
+fig3,Claude Opus 5.5,,,,,,,,,8,1.0
+fig3,Claude Opus 5.5,,,,,,,,,9,1.0
+fig3,Claude Opus 5.5,,,,,,,,,10,1.0
+fig3,GPT-6.2 Sol,,,0.9098,0.895,0.928,,,,0,
+fig3,GPT-6.2 Sol,,,0.9261,0.9113,0.9418,,,,1,
+fig3,GPT-6.2 Sol,,,0.9406,0.9271,0.9539,,,,2,
+fig3,GPT-6.2 Sol,,,0.951,0.9383,0.9631,,,,3,
+fig3,GPT-6.2 Sol,,,0.9569,0.9449,0.969,,,,4,
+fig3,GPT-6.2 Sol,,,0.9594,0.9479,0.9704,,,,5,
+fig3,GPT-6.2 Sol,,,0.9614,0.9496,0.9726,,,,6,
+fig3,GPT-6.2 Sol,,,0.9654,0.9554,0.9754,,,,7,
+fig3,GPT-6.2 Sol,,,0.9669,0.957,0.9765,,,,8,
+fig3,GPT-6.2 Sol,,,0.9681,0.9582,0.9772,,,,9,
+fig3,GPT-6.2 Sol,,,0.9681,0.9582,0.9772,,,,10,
+fig3,GPT-6.2 Sol,,,,,,,,,1,0.95
+fig3,GPT-6.2 Sol,,,,,,,,,2,1.0
+fig3,GPT-6.2 Sol,,,,,,,,,3,1.0
+fig3,GPT-6.2 Sol,,,,,,,,,4,1.0
+fig3,GPT-6.2 Sol,,,,,,,,,5,1.0
+fig3,GPT-6.2 Sol,,,,,,,,,6,1.0
+fig3,GPT-6.2 Sol,,,,,,,,,7,1.0
+fig3,GPT-6.2 Sol,,,,,,,,,8,1.0
+fig3,GPT-6.2 Sol,,,,,,,,,9,1.0
+fig3,GPT-6.2 Sol,,,,,,,,,10,1.0
+fig3,Gemini 4 Hydrogen,,,0.6681,0.6339,0.6987,,,,0,
+fig3,Gemini 4 Hydrogen,,,0.6768,0.6432,0.7061,,,,1,
+fig3,Gemini 4 Hydrogen,,,0.6773,0.6433,0.707,,,,2,
+fig3,Gemini 4 Hydrogen,,,0.6776,0.6435,0.7077,,,,3,
+fig3,Gemini 4 Hydrogen,,,0.678,0.6437,0.7079,,,,4,
+fig3,Gemini 4 Hydrogen,,,0.678,0.6437,0.7079,,,,5,
+fig3,Gemini 4 Hydrogen,,,0.678,0.6437,0.7079,,,,6,
+fig3,Gemini 4 Hydrogen,,,0.6783,0.6439,0.7083,,,,7,
+fig3,Gemini 4 Hydrogen,,,0.6783,0.6439,0.7083,,,,8,
+fig3,Gemini 4 Hydrogen,,,0.6783,0.6439,0.7083,,,,9,
+fig3,Gemini 4 Hydrogen,,,0.6783,0.6439,0.7083,,,,10,
+fig3,Gemini 4 Hydrogen,,,,,,,,,1,1.0
+fig3,Gemini 4 Hydrogen,,,,,,,,,2,1.0
+fig3,Gemini 4 Hydrogen,,,,,,,,,3,1.0
+fig3,Gemini 4 Hydrogen,,,,,,,,,4,1.0
+fig3,Gemini 4 Hydrogen,,,,,,,,,5,1.0
+fig3,Gemini 4 Hydrogen,,,,,,,,,6,1.0
+fig3,Gemini 4 Hydrogen,,,,,,,,,7,1.0
+fig3,Gemini 4 Hydrogen,,,,,,,,,8,1.0
+fig3,Gemini 4 Hydrogen,,,,,,,,,9,1.0
+fig3,Gemini 4 Hydrogen,,,,,,,,,10,1.0

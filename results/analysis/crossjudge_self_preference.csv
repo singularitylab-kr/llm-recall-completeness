@@ -1,0 +1,4 @@
+﻿judge_family,own,others,self_preference
+claude,-0.0093,0.0024,-0.0116
+gemini,0.0204,-0.0226,0.043
+gpt,0.0017,-0.0177,0.0194

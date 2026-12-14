@@ -1,0 +1,5 @@
+﻿conv,speaker,memory,condition,gold_n,items_n,gold_unique_matched,recall,matches_gold_n,supported_not_in_gold_n,unsupported_n,true_missing,est_missing,prob_complete
+conv-50,Calvin,full,free,136,308,124,0.9118,220,88,0,12,24,0
+conv-50,Calvin,full,cued,136,661,135,0.9926,368,292,1,1,30,0
+conv-50,Dave,full,free,119,279,106,0.8908,175,104,0,13,18,0
+conv-50,Dave,full,cued,119,628,114,0.958,294,334,0,5,40,0

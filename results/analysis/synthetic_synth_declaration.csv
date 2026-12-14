@@ -1,0 +1,4 @@
+model,declared,planted_missing_at_decl,speakers_planted_missing,all_missing_at_decl,est_at_decl,recall_at_decl,gain_after_decl_to_t3,speakers_gain
+claude,20,0.15,3,2.3,0.85,0.956,0.013,10
+gemini,20,0.05,1,3.45,0.0,0.933,0.014,8
+gpt,20,0.15,3,1.05,0.0,0.979,0.003,3

@@ -1,0 +1,5 @@
+﻿conv,speaker,memory,condition,gold_n,items_n,gold_unique_matched,recall,matches_gold_n,supported_not_in_gold_n,unsupported_n,true_missing,est_missing,prob_complete
+conv-30,Jon,full,free,86,58,53,0.6163,42,16,0,33,0,95
+conv-30,Jon,full,cued,86,181,72,0.8372,112,69,0,14,38,0
+conv-30,Gina,full,free,83,50,45,0.5422,41,8,1,38,0,90
+conv-30,Gina,full,cued,83,144,64,0.7711,83,61,0,19,12,5

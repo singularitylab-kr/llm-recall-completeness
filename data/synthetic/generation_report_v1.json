@@ -1,0 +1,2809 @@
+[
+ {
+  "dialogue": "synth-00",
+  "session": 1,
+  "attempts": 2,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Aurelio",
+    "fact": "Had a long day on Tuesday"
+   },
+   {
+    "speaker": "Bettina",
+    "fact": "Had a long day too, with rain all afternoon"
+   },
+   {
+    "speaker": "Bettina",
+    "fact": "Has neighbours who can hear her bassoon practice"
+   },
+   {
+    "speaker": "Bettina",
+    "fact": "Has a lounge where the old piano was kept"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-00",
+  "session": 2,
+  "attempts": 1,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 5,
+  "extra": [
+   {
+    "speaker": "Aurelio",
+    "fact": "Aurelio has been feeling mostly tired during the week."
+   },
+   {
+    "speaker": "Aurelio",
+    "fact": "Aurelio has been meaning to get back into reading."
+   },
+   {
+    "speaker": "Bettina",
+    "fact": "Bettina drinks tea in the mornings."
+   },
+   {
+    "speaker": "Aurelio",
+    "fact": "Aurelio walked the river path in Halloran Ford with Thaddeus."
+   },
+   {
+    "speaker": "Aurelio",
+    "fact": "Thaddeus tried to get Aurelio to eat at every diner in Halloran Ford."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-00",
+  "session": 3,
+  "attempts": 1,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 1,
+  "extra": [
+   {
+    "speaker": "Bettina",
+    "fact": "Bettina keeps her spare coins for the bakery savings in a jar on her desk."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-00",
+  "session": 4,
+  "attempts": 3,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Aurelio",
+    "fact": "Aurelio is learning to do everything left-handed while his wrist heals"
+   },
+   {
+    "speaker": "Aurelio",
+    "fact": "Aurelio's writing has become messy since the injury"
+   },
+   {
+    "speaker": "Bettina",
+    "fact": "Bettina went to the café on Sunday"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-00",
+  "session": 5,
+  "attempts": 1,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Bettina",
+    "fact": "Bettina had dinner this evening"
+   },
+   {
+    "speaker": "Aurelio",
+    "fact": "Aurelio has a pile of books waiting to be read"
+   },
+   {
+    "speaker": "Bettina",
+    "fact": "Bettina has mosquito bites or is being bitten by mosquitoes this evening"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-00",
+  "session": 6,
+  "attempts": 2,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 6,
+  "extra": [
+   {
+    "speaker": "Aurelio",
+    "fact": "Aurelio spent the afternoon indoors with a fan blasting to escape the heat"
+   },
+   {
+    "speaker": "Aurelio",
+    "fact": "Bettina once killed a cactus"
+   },
+   {
+    "speaker": "Bettina",
+    "fact": "Bettina is not a morning person"
+   },
+   {
+    "speaker": "Bettina",
+    "fact": "Bettina's legs are sore from running"
+   },
+   {
+    "speaker": "Aurelio",
+    "fact": "Aurelio stays in bed at 5 am"
+   },
+   {
+    "speaker": "Aurelio",
+    "fact": "Aurelio tests recipes on friends"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-00",
+  "session": 7,
+  "attempts": 2,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 1,
+  "extra": [
+   {
+    "speaker": "Aurelio",
+    "fact": "About twelve people attended his library talk about birds last week."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-00",
+  "session": 8,
+  "attempts": 2,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Aurelio",
+    "fact": "Aurelio's flat has a view of the sea from the bathroom window"
+   },
+   {
+    "speaker": "Aurelio",
+    "fact": "Aurelio skimmed a news story about rail strikes"
+   },
+   {
+    "speaker": "Bettina",
+    "fact": "Bettina has been avoiding news headlines all week"
+   },
+   {
+    "speaker": "Aurelio",
+    "fact": "Aurelio is eating leftover pasta from a shop around the corner for dinner tonight"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-00",
+  "session": 9,
+  "attempts": 3,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 5,
+  "extra": [
+   {
+    "speaker": "Bettina",
+    "fact": "Bettina's flat heating has not been fixed and the radiator there clanks."
+   },
+   {
+    "speaker": "Aurelio",
+    "fact": "Aurelio's promotion came with a pay bump."
+   },
+   {
+    "speaker": "Bettina",
+    "fact": "Aurelio labels their own tupperware."
+   },
+   {
+    "speaker": "Aurelio",
+    "fact": "Neighbour Philippa has been paying Aurelio in biscuits for borrowing the car."
+   },
+   {
+    "speaker": "Bettina",
+    "fact": "Bettina is making tea at the time of the chat."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-00",
+  "session": 10,
+  "attempts": 1,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Aurelio",
+    "fact": "Aurelio learned to build the bookshelf by watching a few videos"
+   },
+   {
+    "speaker": "Aurelio",
+    "fact": "Aurelio plans to send Bettina a photo of the bookshelf later"
+   },
+   {
+    "speaker": "Aurelio",
+    "fact": "Aurelio saw the news about the storm coming up the coast this weekend"
+   },
+   {
+    "speaker": "Bettina",
+    "fact": "Bettina's younger brother Marisol texted her asking her to keep an eye on the forecast for him"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-00",
+  "session": 11,
+  "attempts": 2,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Bettina",
+    "fact": "Bettina just got home tonight with numb fingers"
+   },
+   {
+    "speaker": "Aurelio",
+    "fact": "Aurelio is heading to a bus stop to travel home"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-00",
+  "session": 12,
+  "attempts": 1,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 5,
+  "extra": [
+   {
+    "speaker": "Aurelio",
+    "fact": "Has been pottering around the garage since dinner"
+   },
+   {
+    "speaker": "Aurelio",
+    "fact": "Has heating at home that has been making weird noises"
+   },
+   {
+    "speaker": "Aurelio",
+    "fact": "Plans to find a sweater before the night is over"
+   },
+   {
+    "speaker": "Bettina",
+    "fact": "Has been covered in paint all afternoon"
+   },
+   {
+    "speaker": "Bettina",
+    "fact": "Plans to finish the kitchen cabinets"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-01",
+  "session": 1,
+  "attempts": 1,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Delphine",
+    "fact": "Delphine just got home and is on the couch under three blankets"
+   },
+   {
+    "speaker": "Corwin",
+    "fact": "Corwin's cousin Thaddeus wanted to take Corwin out on a boat during the visit"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-01",
+  "session": 2,
+  "attempts": 3,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Corwin",
+    "fact": "Stayed in mostly today instead of going out in the rain"
+   },
+   {
+    "speaker": "Corwin",
+    "fact": "Is a few chapters into Under the Copper Moon"
+   },
+   {
+    "speaker": "Corwin",
+    "fact": "Regularly checks the news"
+   },
+   {
+    "speaker": "Corwin",
+    "fact": "Plans to check on the tortoise tonight before it climbs into the bookshelf"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-01",
+  "session": 3,
+  "attempts": 3,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Corwin",
+    "fact": "Corwin has been stuck in a loop of bad news all week."
+   },
+   {
+    "speaker": "Corwin",
+    "fact": "Corwin used a stern look and a promise of no leftover cake to get Caspian to keep quiet about the party."
+   },
+   {
+    "speaker": "Delphine",
+    "fact": "Delphine walked outside in the rain today."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-01",
+  "session": 4,
+  "attempts": 2,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Delphine",
+    "fact": "Delphine color-codes her grocery list."
+   },
+   {
+    "speaker": "Delphine",
+    "fact": "Delphine works with spreadsheets a lot."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-01",
+  "session": 5,
+  "attempts": 3,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Delphine",
+    "fact": "Delphine has meetings scheduled all afternoon at Sundial"
+   },
+   {
+    "speaker": "Delphine",
+    "fact": "Delphine's wallet contained only a receipt for a sandwich when she lost it on the train"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-01",
+  "session": 6,
+  "attempts": 3,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Delphine",
+    "fact": "Delphine lives in a flat."
+   },
+   {
+    "speaker": "Corwin",
+    "fact": "Corwin waters his vegetable garden every evening."
+   },
+   {
+    "speaker": "Corwin",
+    "fact": "Corwin stays in the shallow end when swimming."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-01",
+  "session": 7,
+  "attempts": 3,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 5,
+  "extra": [
+   {
+    "speaker": "Delphine",
+    "fact": "Delphine is lying on the kitchen tile because of the humidity"
+   },
+   {
+    "speaker": "Corwin",
+    "fact": "Corwin has a fern plant that is nearly dead"
+   },
+   {
+    "speaker": "Corwin",
+    "fact": "Corwin has been sleeping poorly lately"
+   },
+   {
+    "speaker": "Delphine",
+    "fact": "Delphine has been up late at night"
+   },
+   {
+    "speaker": "Corwin",
+    "fact": "Pocket stole one of Corwin's socks"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-01",
+  "session": 8,
+  "attempts": 2,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 5,
+  "extra": [
+   {
+    "speaker": "Delphine",
+    "fact": "Delphine is dreading the coming work week (tomorrow)."
+   },
+   {
+    "speaker": "Corwin",
+    "fact": "Corwin had rough headaches in the first few days after quitting coffee."
+   },
+   {
+    "speaker": "Delphine",
+    "fact": "Delphine had people asking her to fix audio levels at work the day before."
+   },
+   {
+    "speaker": "Delphine",
+    "fact": "Delphine plans to send Corwin a photo of the bookshelf later."
+   },
+   {
+    "speaker": "Corwin",
+    "fact": "Corwin plans to try to sleep early tonight."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-01",
+  "session": 9,
+  "attempts": 2,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Delphine",
+    "fact": "Delphine can barely get out of bed at 8 am."
+   },
+   {
+    "speaker": "Corwin",
+    "fact": "Corwin's bassoon teacher says Corwin's embouchure is a work in progress."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-01",
+  "session": 10,
+  "attempts": 2,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Delphine",
+    "fact": "Delphine's house feels very quiet now that the piano is gone."
+   },
+   {
+    "speaker": "Delphine",
+    "fact": "Delphine is staying home tonight with the heater on, watching the rain and storms."
+   },
+   {
+    "speaker": "Corwin",
+    "fact": "Corwin is staying home tonight with Ozzie asleep on his feet."
+   },
+   {
+    "speaker": "Corwin",
+    "fact": "Corwin spent the afternoon chasing Ozzie around the yard."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-01",
+  "session": 11,
+  "attempts": 1,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 5,
+  "extra": [
+   {
+    "speaker": "Corwin",
+    "fact": "Corwin rents the flat from a landlord"
+   },
+   {
+    "speaker": "Corwin",
+    "fact": "Corwin's flat has radiators that make clanking noises"
+   },
+   {
+    "speaker": "Corwin",
+    "fact": "Corwin plans to stay in this weekend wearing a jumper indoors"
+   },
+   {
+    "speaker": "Delphine",
+    "fact": "Delphine plans to stay in this weekend with a hot drink and watch TV"
+   },
+   {
+    "speaker": "Delphine",
+    "fact": "Delphine rides the scooter to work and wears a helmet when riding it"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-01",
+  "session": 12,
+  "attempts": 1,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 5,
+  "extra": [
+   {
+    "speaker": "Delphine",
+    "fact": "Had a very long day before sitting down to chat"
+   },
+   {
+    "speaker": "Delphine",
+    "fact": "Was not driving near the ring road bridge closure today"
+   },
+   {
+    "speaker": "Delphine",
+    "fact": "Told Henrietta to keep the heater on high in the car"
+   },
+   {
+    "speaker": "Delphine",
+    "fact": "Has been sneaking spoonfuls of the stew while it simmers"
+   },
+   {
+    "speaker": "Corwin",
+    "fact": "Rode the cargo bike home in the drizzle"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-02",
+  "session": 1,
+  "attempts": 1,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Fenella",
+    "fact": "Her first attempt at making risotto went gluey"
+   },
+   {
+    "speaker": "Fenella",
+    "fact": "Her younger brother Leopold just messaged her a meme"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-02",
+  "session": 2,
+  "attempts": 2,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Fenella",
+    "fact": "Fenella's bins were knocked over by the Sunday wind and rolled into the next door neighbour's hedge."
+   },
+   {
+    "speaker": "Fenella",
+    "fact": "Fenella feels both terrified and excited about the team lead promotion."
+   },
+   {
+    "speaker": "Emrys",
+    "fact": "Emrys is trying to avoid the news headlines on the evening of the chat."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-02",
+  "session": 3,
+  "attempts": 1,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Fenella",
+    "fact": "Fenella has been dressing in layers during the cooler, changeable weather."
+   },
+   {
+    "speaker": "Emrys",
+    "fact": "Emrys had previously said they would never get a pet."
+   },
+   {
+    "speaker": "Emrys",
+    "fact": "Emrys is feeling very tired and mentally drained from the non-stop week."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-02",
+  "session": 4,
+  "attempts": 1,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 5,
+  "extra": [
+   {
+    "speaker": "Fenella",
+    "fact": "Fenella takes the train to work every morning."
+   },
+   {
+    "speaker": "Fenella",
+    "fact": "Fenella's neighbours have started giving her looks since she began oboe lessons."
+   },
+   {
+    "speaker": "Fenella",
+    "fact": "Fenella's knees are still sore from the half marathon."
+   },
+   {
+    "speaker": "Fenella",
+    "fact": "Fenella is going to bed soon."
+   },
+   {
+    "speaker": "Emrys",
+    "fact": "Emrys has been dragging and feeling tired all afternoon."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-02",
+  "session": 5,
+  "attempts": 1,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 5,
+  "extra": [
+   {
+    "speaker": "Emrys",
+    "fact": "Emrys lives in a flat"
+   },
+   {
+    "speaker": "Emrys",
+    "fact": "Emrys has been feeling wiped out from the heat"
+   },
+   {
+    "speaker": "Fenella",
+    "fact": "Fenella has been feeling worn out and dragging herself around because of the heat"
+   },
+   {
+    "speaker": "Emrys",
+    "fact": "Emrys wants to go hiking at Danebrook"
+   },
+   {
+    "speaker": "Fenella",
+    "fact": "Fenella is keeping a tally of her falls at bouldering for Emrys"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-02",
+  "session": 6,
+  "attempts": 2,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Emrys",
+    "fact": "Owns a very expensive squash racket"
+   },
+   {
+    "speaker": "Emrys",
+    "fact": "Has sore legs from playing squash"
+   },
+   {
+    "speaker": "Fenella",
+    "fact": "Hurt her thumb while building the bookshelf"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-02",
+  "session": 7,
+  "attempts": 1,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 5,
+  "extra": [
+   {
+    "speaker": "Emrys",
+    "fact": "Emrys went for a walk at lunch today."
+   },
+   {
+    "speaker": "Emrys",
+    "fact": "Emrys works from home on Mondays."
+   },
+   {
+    "speaker": "Emrys",
+    "fact": "Emrys hasn't been to Lissom Point in ages."
+   },
+   {
+    "speaker": "Fenella",
+    "fact": "Fenella has a commute that was badly affected by train delays this week."
+   },
+   {
+    "speaker": "Fenella",
+    "fact": "Fenella had a fan running in her home this afternoon."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-02",
+  "session": 8,
+  "attempts": 2,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 6,
+  "extra": [
+   {
+    "speaker": "Emrys",
+    "fact": "Got a little wet on the way home from work because the wind turned their umbrella inside out"
+   },
+   {
+    "speaker": "Emrys",
+    "fact": "Ate a slice of apple cake from the café near the market this month"
+   },
+   {
+    "speaker": "Emrys",
+    "fact": "Is practising baking every weekend"
+   },
+   {
+    "speaker": "Emrys",
+    "fact": "Is not travelling anywhere this week"
+   },
+   {
+    "speaker": "Fenella",
+    "fact": "Reads every food label twice because of the kiwi allergy"
+   },
+   {
+    "speaker": "Fenella",
+    "fact": "Is going to put the kettle on and find a film to watch tonight"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-02",
+  "session": 9,
+  "attempts": 3,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 10,
+  "extra": [
+   {
+    "speaker": "Emrys",
+    "fact": "Is still living out of boxes half the time"
+   },
+   {
+    "speaker": "Emrys",
+    "fact": "The flat is freezing"
+   },
+   {
+    "speaker": "Emrys",
+    "fact": "Needs to find a proper heater and has not bought one yet"
+   },
+   {
+    "speaker": "Emrys",
+    "fact": "The kitchen in the flat is tiny"
+   },
+   {
+    "speaker": "Emrys",
+    "fact": "The flat has a lovely view over the canal"
+   },
+   {
+    "speaker": "Emrys",
+    "fact": "Plans to stay in over the weekend with a blanket"
+   },
+   {
+    "speaker": "Fenella",
+    "fact": "Got soaked walking back from the shops"
+   },
+   {
+    "speaker": "Fenella",
+    "fact": "Plans to read Emrys's story tonight with a cup of tea"
+   },
+   {
+    "speaker": "Fenella",
+    "fact": "Finds tea does not have the same bite in the mornings"
+   },
+   {
+    "speaker": "Fenella",
+    "fact": "Is going to put the kettle on before the rain gets heavier"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-02",
+  "session": 10,
+  "attempts": 3,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Fenella",
+    "fact": "Is sitting under three blankets because of the cold"
+   },
+   {
+    "speaker": "Emrys",
+    "fact": "Has their face go numb during the cold morning runs"
+   },
+   {
+    "speaker": "Fenella",
+    "fact": "Is making tea right after the chat"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-02",
+  "session": 11,
+  "attempts": 3,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 5,
+  "extra": [
+   {
+    "speaker": "Fenella",
+    "fact": "Checked the weather app twice to confirm it was below zero"
+   },
+   {
+    "speaker": "Fenella",
+    "fact": "Her fingers feel like ice cubes while typing"
+   },
+   {
+    "speaker": "Emrys",
+    "fact": "Their fingers are also cold tonight"
+   },
+   {
+    "speaker": "Fenella",
+    "fact": "Brought a stuffed owl as a prop to the library talk"
+   },
+   {
+    "speaker": "Fenella",
+    "fact": "The library refused permission for a live owl at the talk"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-02",
+  "session": 12,
+  "attempts": 2,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Emrys",
+    "fact": "Emrys hates public speaking."
+   },
+   {
+    "speaker": "Fenella",
+    "fact": "Fenella has been writing again."
+   },
+   {
+    "speaker": "Emrys",
+    "fact": "Emrys plans to stay indoors and put his feet up over the weekend."
+   },
+   {
+    "speaker": "Fenella",
+    "fact": "Fenella plans to send Emrys the link to her published story."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-03",
+  "session": 1,
+  "attempts": 1,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Hesper",
+    "fact": "Hesper keeps spending money on coffee."
+   },
+   {
+    "speaker": "Hesper",
+    "fact": "Hesper is making dinner on the Sunday of the chat."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-03",
+  "session": 2,
+  "attempts": 1,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Gideon",
+    "fact": "Gideon is indoors under a blanket on the night of the chat."
+   },
+   {
+    "speaker": "Hesper",
+    "fact": "Hesper got rained on twice during the Ellingham Cross hike."
+   },
+   {
+    "speaker": "Hesper",
+    "fact": "Hesper's legs are still recovering from the Ellingham Cross hike."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-03",
+  "session": 3,
+  "attempts": 2,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 5,
+  "extra": [
+   {
+    "speaker": "Gideon",
+    "fact": "Gideon has a commute to work."
+   },
+   {
+    "speaker": "Gideon",
+    "fact": "Gideon drinks an espresso every morning."
+   },
+   {
+    "speaker": "Hesper",
+    "fact": "Hesper has been scrolling the news this evening."
+   },
+   {
+    "speaker": "Hesper",
+    "fact": "Hesper has been ignoring weather forecasts since February."
+   },
+   {
+    "speaker": "Hesper",
+    "fact": "Hesper drinks tea now."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-03",
+  "session": 4,
+  "attempts": 1,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 5,
+  "extra": [
+   {
+    "speaker": "Hesper",
+    "fact": "Hesper has a commute to work."
+   },
+   {
+    "speaker": "Hesper",
+    "fact": "Hesper lives in a flat."
+   },
+   {
+    "speaker": "Gideon",
+    "fact": "Gideon helped their neighbour Lysander with a trip."
+   },
+   {
+    "speaker": "Gideon",
+    "fact": "Gideon's car got a new dent over the weekend it was lent to Lysander."
+   },
+   {
+    "speaker": "Gideon",
+    "fact": "Gideon feeds the tortoise dandelions."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-03",
+  "session": 5,
+  "attempts": 2,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 7,
+  "extra": [
+   {
+    "speaker": "Gideon",
+    "fact": "Has been busy lately"
+   },
+   {
+    "speaker": "Gideon",
+    "fact": "Keeps meaning to read A Map of Quiet Rivers"
+   },
+   {
+    "speaker": "Hesper",
+    "fact": "Has been meaning to read Under the Copper Moon"
+   },
+   {
+    "speaker": "Hesper",
+    "fact": "Read the lake sections of A Map of Quiet Rivers with one eye shut"
+   },
+   {
+    "speaker": "Hesper",
+    "fact": "Is scared of spreadsheets"
+   },
+   {
+    "speaker": "Hesper",
+    "fact": "Can barely manage to make a cup in pottery"
+   },
+   {
+    "speaker": "Hesper",
+    "fact": "Is about to put the kettle on before the telly starts"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-03",
+  "session": 6,
+  "attempts": 2,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Hesper",
+    "fact": "Hesper's younger brother Wilhelmina asked to borrow the red pickup truck."
+   },
+   {
+    "speaker": "Hesper",
+    "fact": "Hesper's legs are sore from the half marathon."
+   },
+   {
+    "speaker": "Gideon",
+    "fact": "At Fernmere, Gideon stayed on the shore by the lake while the others swam."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-03",
+  "session": 7,
+  "attempts": 1,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Hesper",
+    "fact": "Hesper has been sitting in front of a fan at home to cope with the heat."
+   },
+   {
+    "speaker": "Hesper",
+    "fact": "Hesper has iced tea and is going to refill it."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-03",
+  "session": 8,
+  "attempts": 3,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Gideon",
+    "fact": "Gideon has been very busy with work lately."
+   },
+   {
+    "speaker": "Gideon",
+    "fact": "Gideon has a daily commute to work."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-03",
+  "session": 9,
+  "attempts": 2,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Gideon",
+    "fact": "Gideon dislikes running."
+   },
+   {
+    "speaker": "Gideon",
+    "fact": "Gideon loves the banjo."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-03",
+  "session": 10,
+  "attempts": 3,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Hesper",
+    "fact": "Hesper is exhausted and wiped out after her Monday."
+   },
+   {
+    "speaker": "Hesper",
+    "fact": "Hesper tuned out most of the day's news."
+   },
+   {
+    "speaker": "Hesper",
+    "fact": "Hesper bribes Pocket out from under the couch with parsley."
+   },
+   {
+    "speaker": "Gideon",
+    "fact": "Gideon had previously sworn they would never get a tattoo."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-03",
+  "session": 11,
+  "attempts": 2,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 6,
+  "extra": [
+   {
+    "speaker": "Gideon",
+    "fact": "Gideon plans to read Hesper's short story before bed."
+   },
+   {
+    "speaker": "Gideon",
+    "fact": "Gideon received a meeting invite titled alignment at work."
+   },
+   {
+    "speaker": "Gideon",
+    "fact": "Gideon has a commute to work."
+   },
+   {
+    "speaker": "Hesper",
+    "fact": "Hesper went outside tonight and had her hood up the whole time."
+   },
+   {
+    "speaker": "Hesper",
+    "fact": "Hesper plans to read The Clockmaker's Daughter of Fenn when the book club does."
+   },
+   {
+    "speaker": "Hesper",
+    "fact": "Hesper is making tea."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-03",
+  "session": 12,
+  "attempts": 2,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 5,
+  "extra": [
+   {
+    "speaker": "Hesper",
+    "fact": "Is not coping well with December"
+   },
+   {
+    "speaker": "Gideon",
+    "fact": "Has the heating on full at home but is still cold"
+   },
+   {
+    "speaker": "Gideon",
+    "fact": "Got tired of pretending to understand his own money"
+   },
+   {
+    "speaker": "Gideon",
+    "fact": "Walked the fields with his cousin Henrietta in Quarley"
+   },
+   {
+    "speaker": "Gideon",
+    "fact": "Hopes the accounting teacher does not assign group projects"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-04",
+  "session": 1,
+  "attempts": 1,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Jessamy",
+    "fact": "Jessamy lives in a flat whose heating doesn't work well."
+   },
+   {
+    "speaker": "Jessamy",
+    "fact": "Jessamy has been reading indoors all week because of the weather."
+   },
+   {
+    "speaker": "Ivo",
+    "fact": "Ivo has not yet chosen a name for the tortoise."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-04",
+  "session": 2,
+  "attempts": 3,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Jessamy",
+    "fact": "Jessamy has not been running lately because the weather has been too miserable outside."
+   },
+   {
+    "speaker": "Jessamy",
+    "fact": "Members of Jessamy's book club already have opinions about the ending of Under the Copper Moon."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-04",
+  "session": 3,
+  "attempts": 2,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Ivo",
+    "fact": "Ivo has a flat that gets cold."
+   },
+   {
+    "speaker": "Jessamy",
+    "fact": "Jessamy bakes, and Ivo thinks her baking would sell out quickly."
+   },
+   {
+    "speaker": "Jessamy",
+    "fact": "Gustav recently messaged Jessamy out of nowhere."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-04",
+  "session": 4,
+  "attempts": 3,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Ivo",
+    "fact": "Ivo reads every food label twice these days"
+   },
+   {
+    "speaker": "Jessamy",
+    "fact": "Jessamy wanted a sausage roll after running the half marathon"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-04",
+  "session": 5,
+  "attempts": 2,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Ivo",
+    "fact": "Ivo feels tired tonight."
+   },
+   {
+    "speaker": "Ivo",
+    "fact": "Ivo can order a coffee in Portuguese without panicking."
+   },
+   {
+    "speaker": "Jessamy",
+    "fact": "Jessamy got the tortoise out from behind a plant pot yesterday by coaxing him with lettuce."
+   },
+   {
+    "speaker": "Jessamy",
+    "fact": "Jessamy is sick of nodding along when people talk about balance sheets."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-04",
+  "session": 6,
+  "attempts": 2,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Ivo",
+    "fact": "Ivo walked home with an umbrella that broke halfway down the high street"
+   },
+   {
+    "speaker": "Ivo",
+    "fact": "Ivo burns toast"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-04",
+  "session": 7,
+  "attempts": 3,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Ivo",
+    "fact": "Ivo read the last page of Winter at Kelloway on a bus, and people stared"
+   },
+   {
+    "speaker": "Jessamy",
+    "fact": "Jessamy is currently on chapter ten of Winter at Kelloway"
+   },
+   {
+    "speaker": "Jessamy",
+    "fact": "Jessamy capsized twice during their first kayak polo session"
+   },
+   {
+    "speaker": "Jessamy",
+    "fact": "Jessamy killed a cactus in the past"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-04",
+  "session": 8,
+  "attempts": 1,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 1,
+  "extra": [
+   {
+    "speaker": "Jessamy",
+    "fact": "Has been living in front of a fan to cope with the heat this week"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-04",
+  "session": 9,
+  "attempts": 2,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Ivo",
+    "fact": "Ivo has been drinking a lot of water lately"
+   },
+   {
+    "speaker": "Ivo",
+    "fact": "Ivo has been getting headaches"
+   },
+   {
+    "speaker": "Ivo",
+    "fact": "Ivo is sitting on the sofa in socks this evening"
+   },
+   {
+    "speaker": "Jessamy",
+    "fact": "Jessamy has been staring at a spreadsheet since lunch"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-04",
+  "session": 10,
+  "attempts": 3,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Jessamy",
+    "fact": "Jessamy scraped the windscreen of her car this morning"
+   },
+   {
+    "speaker": "Ivo",
+    "fact": "Ivo had to put his coat on indoors earlier"
+   },
+   {
+    "speaker": "Ivo",
+    "fact": "Leopold rang Ivo earlier to complain about the trains"
+   },
+   {
+    "speaker": "Ivo",
+    "fact": "Ivo saw some of the news coverage about the trains"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-04",
+  "session": 11,
+  "attempts": 1,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Ivo",
+    "fact": "Ivo rode the bus home today and got soaked in the rain"
+   },
+   {
+    "speaker": "Jessamy",
+    "fact": "Jessamy is wearing three layers of clothing because she feels cold"
+   },
+   {
+    "speaker": "Ivo",
+    "fact": "Ivo is eating leftover chestnut ravioli for lunch today"
+   },
+   {
+    "speaker": "Ivo",
+    "fact": "Ivo is planning to get takeaway food this week"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-04",
+  "session": 12,
+  "attempts": 3,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Jessamy",
+    "fact": "Jessamy had a disastrous commute on the morning of the chat."
+   },
+   {
+    "speaker": "Jessamy",
+    "fact": "Ivo cannot split a bar bill without having a meltdown."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-05",
+  "session": 1,
+  "attempts": 2,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Kasimir",
+    "fact": "Ezekiel came over to Kasimir's home earlier that day."
+   },
+   {
+    "speaker": "Linnea",
+    "fact": "Linnea uses a language learning app for Portuguese that sends notifications."
+   },
+   {
+    "speaker": "Linnea",
+    "fact": "Linnea has owned a copy of The Glass Orchard on her shelf for ages."
+   },
+   {
+    "speaker": "Linnea",
+    "fact": "Linnea has been avoiding the news."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-05",
+  "session": 2,
+  "attempts": 2,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Linnea",
+    "fact": "Linnea has a daily commute that would be affected by the rail strike."
+   },
+   {
+    "speaker": "Kasimir",
+    "fact": "Kasimir owns a bike."
+   },
+   {
+    "speaker": "Kasimir",
+    "fact": "Kasimir has a mum."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-05",
+  "session": 3,
+  "attempts": 2,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Kasimir",
+    "fact": "Kasimir started reading Under the Copper Moon a while ago but got distracted and stopped."
+   },
+   {
+    "speaker": "Kasimir",
+    "fact": "Kasimir plans to finish reading Under the Copper Moon this week."
+   },
+   {
+    "speaker": "Kasimir",
+    "fact": "Kasimir sent Linnea about forty pictures from the Caddon Bay hiking trip."
+   },
+   {
+    "speaker": "Linnea",
+    "fact": "Linnea is clearing out stuff in her home."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-05",
+  "session": 4,
+  "attempts": 3,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Linnea",
+    "fact": "Her mum sent her three links about the big storm up north before she had breakfast."
+   },
+   {
+    "speaker": "Kasimir",
+    "fact": "He has been getting headaches since quitting coffee, and they are finally easing off."
+   },
+   {
+    "speaker": "Kasimir",
+    "fact": "He drinks herbal tea now instead of coffee."
+   },
+   {
+    "speaker": "Linnea",
+    "fact": "She has a morning cup of coffee every day."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-05",
+  "session": 5,
+  "attempts": 1,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Kasimir",
+    "fact": "Kasimir plans to attend Linnea's oboe recital and clap extra loud."
+   },
+   {
+    "speaker": "Kasimir",
+    "fact": "Kasimir plans to read Linnea's published story with a cup of tea."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-05",
+  "session": 6,
+  "attempts": 3,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 0,
+  "extra": []
+ },
+ {
+  "dialogue": "synth-05",
+  "session": 7,
+  "attempts": 3,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Linnea",
+    "fact": "Linnea got home soaked after the storm."
+   },
+   {
+    "speaker": "Linnea",
+    "fact": "Linnea carried a bag of compost on the front of her cargo bike."
+   },
+   {
+    "speaker": "Linnea",
+    "fact": "Linnea has not started reading Winter at Kelloway yet."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-05",
+  "session": 8,
+  "attempts": 2,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Linnea",
+    "fact": "Linnea walked over to wherever they were meeting in the rain."
+   },
+   {
+    "speaker": "Linnea",
+    "fact": "Linnea did not bring an umbrella."
+   },
+   {
+    "speaker": "Kasimir",
+    "fact": "Kasimir has been busy this week."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-05",
+  "session": 9,
+  "attempts": 2,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Kasimir",
+    "fact": "Had a quiet pint to celebrate the promotion and then fell asleep on the sofa at nine"
+   },
+   {
+    "speaker": "Kasimir",
+    "fact": "Has been switching the lamps on at four in the afternoon because of the grey weather"
+   },
+   {
+    "speaker": "Linnea",
+    "fact": "Gets attached to the animals at the shelter"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-05",
+  "session": 10,
+  "attempts": 1,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Kasimir",
+    "fact": "His hands are numb from the cold tonight."
+   },
+   {
+    "speaker": "Kasimir",
+    "fact": "He cooked toast for dinner last week, which he described as a bad cooking week."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-05",
+  "session": 11,
+  "attempts": 3,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Kasimir",
+    "fact": "Kasimir was in pajamas at seven on Friday evening."
+   },
+   {
+    "speaker": "Kasimir",
+    "fact": "Kasimir described their week as long."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-05",
+  "session": 12,
+  "attempts": 1,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 5,
+  "extra": [
+   {
+    "speaker": "Linnea",
+    "fact": "Linnea's car didn't want to start on the morning of the chat"
+   },
+   {
+    "speaker": "Kasimir",
+    "fact": "Kasimir has been stuck inside all week doing nothing but painting"
+   },
+   {
+    "speaker": "Kasimir",
+    "fact": "Kasimir can barely get out of bed at eight in the morning"
+   },
+   {
+    "speaker": "Linnea",
+    "fact": "Linnea's shins complained a bit on Tuesday from running"
+   },
+   {
+    "speaker": "Linnea",
+    "fact": "Linnea plans to bring a squash when she visits Kasimir"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-06",
+  "session": 1,
+  "attempts": 3,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 1,
+  "extra": [
+   {
+    "speaker": "Mattias",
+    "fact": "Received a medal for the orienteering tournament prize"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-06",
+  "session": 2,
+  "attempts": 1,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Nerys",
+    "fact": "Got her shoes absolutely soaked in the rain today"
+   },
+   {
+    "speaker": "Nerys",
+    "fact": "Feels depressed because of the news today"
+   },
+   {
+    "speaker": "Mattias",
+    "fact": "His new ankle tattoo hurts when his socks rub against it"
+   },
+   {
+    "speaker": "Mattias",
+    "fact": "Sitting in the chair while getting the tattoo was the worst part"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-06",
+  "session": 3,
+  "attempts": 1,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Mattias",
+    "fact": "Got lost twice finding the staff door at Hollowcrest Foods"
+   },
+   {
+    "speaker": "Mattias",
+    "fact": "Is usually still asleep at 5 am"
+   },
+   {
+    "speaker": "Mattias",
+    "fact": "Will be working at the soup station"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-06",
+  "session": 4,
+  "attempts": 3,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Mattias",
+    "fact": "Mattias stepped out without a jacket this morning and regretted it."
+   },
+   {
+    "speaker": "Nerys",
+    "fact": "Nerys has recently been caught in the rain and got soaked."
+   },
+   {
+    "speaker": "Nerys",
+    "fact": "Nerys is about to put the kettle on to make a drink."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-06",
+  "session": 5,
+  "attempts": 2,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 1,
+  "extra": [
+   {
+    "speaker": "Nerys",
+    "fact": "Nerys hated running at school."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-06",
+  "session": 6,
+  "attempts": 2,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Mattias",
+    "fact": "Mattias has been hiding indoors with the fan on full blast during the heatwave."
+   },
+   {
+    "speaker": "Nerys",
+    "fact": "Nerys took a long walk the morning of the chat, before the heat got bad."
+   },
+   {
+    "speaker": "Nerys",
+    "fact": "Nerys does not have to commute to work."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-06",
+  "session": 7,
+  "attempts": 2,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 1,
+  "extra": [
+   {
+    "speaker": "Mattias",
+    "fact": "Henrietta still teases or roasts Mattias about everything"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-06",
+  "session": 8,
+  "attempts": 3,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 6,
+  "extra": [
+   {
+    "speaker": "Nerys",
+    "fact": "Mattias walks everywhere."
+   },
+   {
+    "speaker": "Mattias",
+    "fact": "Nerys takes a 7am train."
+   },
+   {
+    "speaker": "Nerys",
+    "fact": "Nerys eats too many biscuits."
+   },
+   {
+    "speaker": "Nerys",
+    "fact": "Nerys has been feeling grumpy since cutting out coffee."
+   },
+   {
+    "speaker": "Mattias",
+    "fact": "Mattias has gotten good at reading food labels."
+   },
+   {
+    "speaker": "Nerys",
+    "fact": "Nerys stopped checking weather forecasts."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-06",
+  "session": 9,
+  "attempts": 1,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Mattias",
+    "fact": "Mattias had headaches after quitting coffee, though they are mostly gone now."
+   },
+   {
+    "speaker": "Mattias",
+    "fact": "Mattias's flat has a bathroom radiator that behaves unpredictably."
+   },
+   {
+    "speaker": "Nerys",
+    "fact": "Nerys has a mug of something hot every morning."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-06",
+  "session": 10,
+  "attempts": 1,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Nerys",
+    "fact": "Nerys has been stuck at her desk all week."
+   },
+   {
+    "speaker": "Mattias",
+    "fact": "Mattias bakes sourdough bread."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-06",
+  "session": 11,
+  "attempts": 2,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Nerys",
+    "fact": "Nearly lost a glove on the way back from somewhere that evening"
+   },
+   {
+    "speaker": "Nerys",
+    "fact": "Became obsessed with the robins that hang around the car park"
+   },
+   {
+    "speaker": "Nerys",
+    "fact": "Used to live somewhere noisy before moving to the flat"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-06",
+  "session": 12,
+  "attempts": 3,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Mattias",
+    "fact": "Mattias plans to send Nerys a photo of the bookshelf once the light is better"
+   },
+   {
+    "speaker": "Mattias",
+    "fact": "Nerys has another squash match coming up"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-07",
+  "session": 1,
+  "attempts": 1,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Osric",
+    "fact": "Walked back from the bus stop in the sleet"
+   },
+   {
+    "speaker": "Osric",
+    "fact": "Has a job and goes to work"
+   },
+   {
+    "speaker": "Perpetua",
+    "fact": "Got enough money from the piano sale to buy a new coffee machine"
+   },
+   {
+    "speaker": "Perpetua",
+    "fact": "Can barely get up for the kettle before eight in the morning"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-07",
+  "session": 2,
+  "attempts": 3,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 6,
+  "extra": [
+   {
+    "speaker": "Perpetua",
+    "fact": "Perpetua started reading A Map of Quiet Rivers but gave up halfway through because it was slow."
+   },
+   {
+    "speaker": "Osric",
+    "fact": "Osric has always wanted to see Lissom Point."
+   },
+   {
+    "speaker": "Osric",
+    "fact": "Osric's shoulder is sore from archery."
+   },
+   {
+    "speaker": "Perpetua",
+    "fact": "Perpetua's book club has four members so far."
+   },
+   {
+    "speaker": "Perpetua",
+    "fact": "Perpetua is wrapped in a blanket while sitting down at 7 pm."
+   },
+   {
+    "speaker": "Osric",
+    "fact": "Osric turned the heater up twice and his fingers are numb from the cold."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-07",
+  "session": 3,
+  "attempts": 2,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Perpetua",
+    "fact": "Osric sounded frazzled in their previous chat."
+   },
+   {
+    "speaker": "Osric",
+    "fact": "Osric prefers walking over riding a scooter."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-07",
+  "session": 4,
+  "attempts": 3,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Perpetua",
+    "fact": "Her new job at Tessaline Labs involves a lot of meetings."
+   },
+   {
+    "speaker": "Perpetua",
+    "fact": "The people she works with at Tessaline Labs are nice."
+   },
+   {
+    "speaker": "Osric",
+    "fact": "Osric has a heating bill that is high because of the cold weather."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-07",
+  "session": 5,
+  "attempts": 1,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Perpetua",
+    "fact": "Perpetua has been stuck indoors all afternoon"
+   },
+   {
+    "speaker": "Perpetua",
+    "fact": "Perpetua is in a group chat"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-07",
+  "session": 6,
+  "attempts": 3,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Osric",
+    "fact": "Spent most of the afternoon on the sofa trying to stay cool."
+   },
+   {
+    "speaker": "Osric",
+    "fact": "Five people have signed up so far for the book club."
+   },
+   {
+    "speaker": "Perpetua",
+    "fact": "Is nervous about the cooking part of making saffron lentil stew."
+   },
+   {
+    "speaker": "Perpetua",
+    "fact": "Is drinking cold lemonade for now."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-07",
+  "session": 7,
+  "attempts": 2,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Osric",
+    "fact": "Osric's flat felt like an oven by six in the evening because of the heat."
+   },
+   {
+    "speaker": "Perpetua",
+    "fact": "Perpetua spent the afternoon with a fan pointed at her face to cope with the heat."
+   },
+   {
+    "speaker": "Perpetua",
+    "fact": "Perpetua plans to run a bath and lie flat on the floor for an hour that evening."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-07",
+  "session": 8,
+  "attempts": 1,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Osric",
+    "fact": "Osric can hear the gulls at six every morning from his flat."
+   },
+   {
+    "speaker": "Osric",
+    "fact": "Osric is still unpacking boxes in his new flat."
+   },
+   {
+    "speaker": "Perpetua",
+    "fact": "Perpetua owns flat-pack and secondhand furniture that leans."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-07",
+  "session": 9,
+  "attempts": 3,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Osric",
+    "fact": "Osric lives in a flat"
+   },
+   {
+    "speaker": "Osric",
+    "fact": "Osric's knees are sore"
+   },
+   {
+    "speaker": "Osric",
+    "fact": "Osric once described the stairs as a cardio workout"
+   },
+   {
+    "speaker": "Perpetua",
+    "fact": "Perpetua shut the windows tonight"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-07",
+  "session": 10,
+  "attempts": 3,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Perpetua",
+    "fact": "Perpetua is feeling exhausted on Monday evening at 7."
+   },
+   {
+    "speaker": "Osric",
+    "fact": "Osric left a slice of the black sesame cake in the fridge for Perpetua."
+   },
+   {
+    "speaker": "Osric",
+    "fact": "The first two of Osric's pottery bowls collapsed in the kiln."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-07",
+  "session": 11,
+  "attempts": 1,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Osric",
+    "fact": "Osric's arms are sore from the painting work."
+   },
+   {
+    "speaker": "Perpetua",
+    "fact": "Perpetua is staying in tonight with a cup of tea."
+   },
+   {
+    "speaker": "Perpetua",
+    "fact": "Perpetua is wearing two jumpers tonight."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-07",
+  "session": 12,
+  "attempts": 2,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Perpetua",
+    "fact": "Perpetua is sitting on the sofa with a cup of tea."
+   },
+   {
+    "speaker": "Osric",
+    "fact": "Osric scraped the frost off his car windscreen this morning."
+   },
+   {
+    "speaker": "Osric",
+    "fact": "Osric has had Winter at Kelloway on his reading list for a long time."
+   },
+   {
+    "speaker": "Osric",
+    "fact": "Osric plans to read Winter at Kelloway."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-08",
+  "session": 1,
+  "attempts": 1,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 5,
+  "extra": [
+   {
+    "speaker": "Rosalind",
+    "fact": "Rosalind has been hiding under a blanket since lunch on Saturday"
+   },
+   {
+    "speaker": "Quentin",
+    "fact": "Quentin skimmed the news headlines and gave up on them"
+   },
+   {
+    "speaker": "Quentin",
+    "fact": "Quentin has never visited Vessel Rock and has only seen it in photos"
+   },
+   {
+    "speaker": "Quentin",
+    "fact": "Quentin tends to panic quietly and say 'let me check' when asked for sign-off"
+   },
+   {
+    "speaker": "Quentin",
+    "fact": "Quentin is planning to go on another walk"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-08",
+  "session": 2,
+  "attempts": 2,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 1,
+  "extra": [
+   {
+    "speaker": "Rosalind",
+    "fact": "Rosalind has a daily commute, and it was badly disrupted by the snowstorm delays on the highway."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-08",
+  "session": 3,
+  "attempts": 2,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Rosalind",
+    "fact": "Has Salt and Lanterns on her reading list and has kept putting it off"
+   },
+   {
+    "speaker": "Quentin",
+    "fact": "Has never been to Quarley"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-08",
+  "session": 4,
+  "attempts": 2,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Quentin",
+    "fact": "Spent Wednesday afternoon staying in because of the rain, drinking tea"
+   },
+   {
+    "speaker": "Quentin",
+    "fact": "Has a lot of outdoor jobs he wants to get done"
+   },
+   {
+    "speaker": "Rosalind",
+    "fact": "Mixed up Portuguese words and accidentally said she was a fish instead of hungry"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-08",
+  "session": 5,
+  "attempts": 2,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Quentin",
+    "fact": "Quentin and Rosalind recently spoke on the phone, and Quentin noticed Rosalind sounded exhausted."
+   },
+   {
+    "speaker": "Quentin",
+    "fact": "Quentin describes himself as nosy."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-08",
+  "session": 6,
+  "attempts": 1,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Rosalind",
+    "fact": "Rosalind is terrible with a drill."
+   },
+   {
+    "speaker": "Quentin",
+    "fact": "Quentin is supposed to be heading out on Saturday."
+   },
+   {
+    "speaker": "Quentin",
+    "fact": "Quentin's fingertips are already sore from the mandolin lessons."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-08",
+  "session": 7,
+  "attempts": 3,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Rosalind",
+    "fact": "Rosalind felt like a wet noodle, drained by the heat, all afternoon"
+   },
+   {
+    "speaker": "Rosalind",
+    "fact": "Ottilie called Rosalind this morning"
+   },
+   {
+    "speaker": "Rosalind",
+    "fact": "Ottilie is going through a mess and drama right now"
+   },
+   {
+    "speaker": "Quentin",
+    "fact": "Quentin has a bad headache from quitting coffee"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-08",
+  "session": 8,
+  "attempts": 1,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Rosalind",
+    "fact": "Rosalind had a ridiculous day before the chat."
+   },
+   {
+    "speaker": "Rosalind",
+    "fact": "Rosalind lives in a flat."
+   },
+   {
+    "speaker": "Quentin",
+    "fact": "Quentin stood in front of the fridge for ten minutes because of the heat."
+   },
+   {
+    "speaker": "Quentin",
+    "fact": "Quentin plans to sleep with the window open tonight."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-08",
+  "session": 9,
+  "attempts": 3,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Rosalind",
+    "fact": "Her shoes got wet from being out in the rain this morning"
+   },
+   {
+    "speaker": "Rosalind",
+    "fact": "Her forearms are sore from the bouldering tournament"
+   },
+   {
+    "speaker": "Rosalind",
+    "fact": "She sometimes sends V5 boulder problems but often falls off in the same spot"
+   },
+   {
+    "speaker": "Quentin",
+    "fact": "The bus out of Tarrow was always late when he was growing up"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-08",
+  "session": 10,
+  "attempts": 2,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Rosalind",
+    "fact": "Rosalind has a job and has to get up early for work."
+   },
+   {
+    "speaker": "Rosalind",
+    "fact": "A shelter cat took Rosalind's scarf and hid it under a radiator."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-08",
+  "session": 11,
+  "attempts": 1,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Rosalind",
+    "fact": "Her umbrella broke around four in the afternoon during the rain."
+   },
+   {
+    "speaker": "Quentin",
+    "fact": "He commutes to work and relies on public transit, which the strike is disrupting."
+   },
+   {
+    "speaker": "Rosalind",
+    "fact": "She plans to work from her couch during the transit strike."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-08",
+  "session": 12,
+  "attempts": 3,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 6,
+  "extra": [
+   {
+    "speaker": "Quentin",
+    "fact": "Quentin is staying in tonight with the heating on full blast and not going out"
+   },
+   {
+    "speaker": "Quentin",
+    "fact": "Quentin's furniture assembly attempts usually end with him struggling with an Allen key"
+   },
+   {
+    "speaker": "Rosalind",
+    "fact": "Rosalind has never been to Ostravale"
+   },
+   {
+    "speaker": "Quentin",
+    "fact": "Quentin cannot grow anything, not even cress"
+   },
+   {
+    "speaker": "Rosalind",
+    "fact": "Rosalind is not going anywhere over the weekend"
+   },
+   {
+    "speaker": "Quentin",
+    "fact": "Quentin is going to find a blanket"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-09",
+  "session": 1,
+  "attempts": 3,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Thessaly",
+    "fact": "Thessaly's commute is disrupted by the rail strike."
+   },
+   {
+    "speaker": "Thessaly",
+    "fact": "Thessaly is at home on the couch drinking tea."
+   },
+   {
+    "speaker": "Silvan",
+    "fact": "Silvan lives in a flat."
+   },
+   {
+    "speaker": "Silvan",
+    "fact": "Silvan received a medal and a cup at the fencing tournament and is keeping both."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-09",
+  "session": 2,
+  "attempts": 1,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Thessaly",
+    "fact": "Thessaly is comfortable in water"
+   },
+   {
+    "speaker": "Thessaly",
+    "fact": "Thessaly has blisters from digging"
+   },
+   {
+    "speaker": "Silvan",
+    "fact": "Silvan's fingers hurt from playing banjo"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-09",
+  "session": 3,
+  "attempts": 3,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Thessaly",
+    "fact": "Ottilie called Thessaly out of nowhere the day before and they talked for an hour."
+   },
+   {
+    "speaker": "Thessaly",
+    "fact": "Silvan is the one who actually answers emails."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-09",
+  "session": 4,
+  "attempts": 1,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Thessaly",
+    "fact": "Thessaly had a quiet dinner to celebrate the promotion."
+   },
+   {
+    "speaker": "Silvan",
+    "fact": "Silvan walked somewhere in the rain and got soaked on the way."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-09",
+  "session": 5,
+  "attempts": 2,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Thessaly",
+    "fact": "Thessaly rode the bus today, and it got stuck behind a large puddle."
+   },
+   {
+    "speaker": "Thessaly",
+    "fact": "Thessaly drinks coffee every morning."
+   },
+   {
+    "speaker": "Silvan",
+    "fact": "Silvan owned a car before and had sworn never to own one again."
+   },
+   {
+    "speaker": "Silvan",
+    "fact": "Silvan has been getting headaches since quitting coffee."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-09",
+  "session": 6,
+  "attempts": 2,
+  "planted": 6,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Silvan",
+    "fact": "Has been lying on the sofa for much of the day"
+   },
+   {
+    "speaker": "Thessaly",
+    "fact": "Drinks herbal tea now"
+   },
+   {
+    "speaker": "Silvan",
+    "fact": "Plans to do nothing over the weekend"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-09",
+  "session": 7,
+  "attempts": 2,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Thessaly",
+    "fact": "Thessaly had the windows open all afternoon and still felt sticky"
+   },
+   {
+    "speaker": "Silvan",
+    "fact": "Silvan owns birding books"
+   },
+   {
+    "speaker": "Thessaly",
+    "fact": "Thessaly planned to go to bed around nine that evening"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-09",
+  "session": 8,
+  "attempts": 1,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Thessaly",
+    "fact": "Thessaly's hands are already sore from the steel drum lessons."
+   },
+   {
+    "speaker": "Thessaly",
+    "fact": "Thessaly owns a bookshelf that wobbles."
+   },
+   {
+    "speaker": "Silvan",
+    "fact": "Silvan's gutters are overflowing."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-09",
+  "session": 9,
+  "attempts": 2,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Silvan",
+    "fact": "Has been wearing the same damp jumper since Monday"
+   },
+   {
+    "speaker": "Thessaly",
+    "fact": "Reads every food label carefully before eating something"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-09",
+  "session": 10,
+  "attempts": 2,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 3,
+  "extra": [
+   {
+    "speaker": "Silvan",
+    "fact": "Has been watching videos about risotto"
+   },
+   {
+    "speaker": "Thessaly",
+    "fact": "Has a Christmas tree with lights at home"
+   },
+   {
+    "speaker": "Silvan",
+    "fact": "Does not plan to drive tomorrow because of the snow"
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-09",
+  "session": 11,
+  "attempts": 2,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 2,
+  "extra": [
+   {
+    "speaker": "Thessaly",
+    "fact": "Thessaly does not plan to go out over the weekend unless absolutely necessary."
+   },
+   {
+    "speaker": "Thessaly",
+    "fact": "Thessaly felt bored with their work or routine before signing up for the course."
+   }
+  ]
+ },
+ {
+  "dialogue": "synth-09",
+  "session": 12,
+  "attempts": 2,
+  "planted": 4,
+  "missing_anchor": 0,
+  "extra_facts": 4,
+  "extra": [
+   {
+    "speaker": "Thessaly",
+    "fact": "Thessaly is in her pajamas on Thursday evening."
+   },
+   {
+    "speaker": "Silvan",
+    "fact": "Ozzie tried to climb into Silvan's boot this morning."
+   },
+   {
+    "speaker": "Silvan",
+    "fact": "Ozzie knocked Silvan's pen off the table."
+   },
+   {
+    "speaker": "Thessaly",
+    "fact": "Thessaly has been avoiding the news all week."
+   }
+  ]
+ }
+]

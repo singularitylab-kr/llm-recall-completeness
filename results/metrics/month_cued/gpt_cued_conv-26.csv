@@ -1,0 +1,5 @@
+﻿conv,speaker,memory,condition,gold_n,items_n,gold_unique_matched,recall,matches_gold_n,supported_not_in_gold_n,unsupported_n,true_missing,est_missing,prob_complete
+conv-26,Caroline,full,free,102,275,98,0.9608,179,96,0,4,22,0
+conv-26,Caroline,full,cued,102,585,100,0.9804,269,315,1,2,26,0
+conv-26,Melanie,full,free,82,241,80,0.9756,137,103,1,2,20,0
+conv-26,Melanie,full,cued,82,467,82,1.0,207,254,6,0,72,0

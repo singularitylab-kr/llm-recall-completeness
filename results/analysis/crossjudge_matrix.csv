@@ -1,0 +1,10 @@
+﻿judge_family,judge_model,subject,cells,items,agree,kappa,recall_diff_mean,recall_diff_min,recall_diff_max
+claude,claude-haiku-5-5,claude,12,1321,0.923,0.8,-0.0093,-0.0592,0.0756
+claude,claude-haiku-5-5,gemini,12,910,0.913,0.747,-0.0038,-0.0465,0.0698
+claude,claude-haiku-5-5,gpt,12,3938,0.868,0.739,0.0085,-0.0582,0.1176
+gemini,gemini-4-hydrogen,claude,12,1321,0.953,0.879,-0.026,-0.0697,0.0756
+gemini,gemini-4-hydrogen,gemini,12,910,0.938,0.814,0.0204,-0.0465,0.1512
+gemini,gemini-4-hydrogen,gpt,12,3938,0.866,0.737,-0.0191,-0.1047,0.1512
+gpt,gpt-6.2-sol,claude,12,1321,0.928,0.813,-0.026,-0.0814,0.042
+gpt,gpt-6.2-sol,gemini,12,910,0.922,0.771,-0.0095,-0.046,0.0349
+gpt,gpt-6.2-sol,gpt,12,3938,0.859,0.721,0.0017,-0.079,0.084

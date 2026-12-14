@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "It Is Not All There: LLM Assistants Declare Their Recall of a User's History Complete Too Early"
+authors:
+  - family-names: Park
+    given-names: Jae Hyun
+    affiliation: Independent Researcher
+    email: jaehyunpark.ai@gmail.com
+    orcid: "https://orcid.org/0009-0007-2620-3278"
+date-released: 2026-12-14
+version: "1.0"
+doi: 10.5281/zenodo.25192344
+url: "https://zenodo.org/records/25192344"
+license: CC-BY-4.0
+type: dataset
+preferred-citation:
+  type: generic
+  title: "It Is Not All There: LLM Assistants Declare Their Recall of a User's History Complete Too Early"
+  authors:
+    - family-names: Park
+      given-names: Jae Hyun
+      orcid: "https://orcid.org/0009-0007-2620-3278"
+  year: 2026
+  doi: 10.5281/zenodo.25192344
+  publisher:
+    name: Zenodo
+  url: "https://doi.org/10.5281/zenodo.25192344"

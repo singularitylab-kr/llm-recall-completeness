@@ -1,0 +1,5 @@
+﻿conv,speaker,memory,condition,gold_n,items_n,gold_unique_matched,recall,matches_gold_n,supported_not_in_gold_n,unsupported_n,true_missing,est_missing,prob_complete
+conv-44,Audrey,full,free,152,261,145,0.9539,180,81,0,7,15,1
+conv-44,Audrey,full,cued,152,756,150,0.9868,361,394,1,2,43,0
+conv-44,Andrew,full,free,125,291,113,0.904,154,137,0,12,28,0
+conv-44,Andrew,full,cued,125,618,119,0.952,247,371,0,6,40,0

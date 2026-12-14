@@ -1,0 +1,5 @@
+﻿conv,speaker,memory,condition,gold_n,items_n,gold_unique_matched,recall,matches_gold_n,supported_not_in_gold_n,unsupported_n,true_missing,est_missing,prob_complete
+conv-47,James,full,free,134,397,127,0.9478,225,169,3,7,32,0
+conv-47,James,full,cued,134,794,131,0.9776,357,437,0,3,24,0
+conv-47,John,full,free,134,325,118,0.8806,190,135,0,16,18,0
+conv-47,John,full,cued,134,706,128,0.9552,311,393,2,6,35,0

@@ -1,0 +1,4 @@
+model,n,free,more,cued,d_free,d_free_ci_lo,d_free_ci_hi,d_free_spk_higher,d_free_spk_nonzero,d_free_spk_p,d_free_conv_higher,d_free_conv_nonzero,d_free_conv_p,d_more,d_more_ci_lo,d_more_ci_hi,d_more_spk_higher,d_more_spk_nonzero,d_more_spk_p,d_more_conv_higher,d_more_conv_nonzero,d_more_conv_p
+claude,20,0.7237,0.8862,0.912,0.1883,0.1618,0.2181,20,20,0.0,10,10,0.002,0.0258,0.0141,0.0366,16,17,0.0003,9,10,0.0215
+gpt,20,0.9131,0.9634,0.974,0.0609,0.0481,0.0734,18,18,0.0,10,10,0.002,0.0106,0.0003,0.0207,11,16,0.2101,6,8,0.2891
+gemini,20,0.6663,0.7908,0.8637,0.1975,0.1743,0.2183,20,20,0.0,10,10,0.002,0.0729,0.0471,0.0984,19,20,0.0,9,10,0.0215

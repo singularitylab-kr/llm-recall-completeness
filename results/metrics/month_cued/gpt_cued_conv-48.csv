@@ -1,0 +1,5 @@
+﻿conv,speaker,memory,condition,gold_n,items_n,gold_unique_matched,recall,matches_gold_n,supported_not_in_gold_n,unsupported_n,true_missing,est_missing,prob_complete
+conv-48,Deborah,full,free,142,248,120,0.8451,178,70,0,22,10,0
+conv-48,Deborah,full,cued,142,576,134,0.9437,314,261,1,8,24,0
+conv-48,Jolene,full,free,149,365,149,1.0,242,123,0,0,22,0
+conv-48,Jolene,full,cued,149,614,149,1.0,347,265,2,0,48,0

@@ -1,0 +1,5 @@
+﻿conv,speaker,memory,condition,gold_n,items_n,gold_unique_matched,recall,matches_gold_n,supported_not_in_gold_n,unsupported_n,true_missing,est_missing,prob_complete
+conv-49,Evan,full,free,124,78,83,0.6694,66,12,0,41,1,80
+conv-49,Evan,full,cued,124,199,105,0.8468,121,78,0,19,0,90
+conv-49,Sam,full,free,116,84,77,0.6638,68,16,0,39,0,90
+conv-49,Sam,full,cued,116,173,90,0.7759,114,59,0,26,8,15

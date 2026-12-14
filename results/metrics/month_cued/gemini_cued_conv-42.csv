@@ -1,0 +1,5 @@
+﻿conv,speaker,memory,condition,gold_n,items_n,gold_unique_matched,recall,matches_gold_n,supported_not_in_gold_n,unsupported_n,true_missing,est_missing,prob_complete
+conv-42,Joanna,full,free,146,114,112,0.7671,101,13,0,34,0,92
+conv-42,Joanna,full,cued,146,280,130,0.8904,185,94,1,16,1,80
+conv-42,Nate,full,free,120,82,77,0.6417,63,19,0,43,2,75
+conv-42,Nate,full,cued,120,259,107,0.8917,145,113,1,13,3,30

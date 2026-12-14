@@ -1,0 +1,4 @@
+﻿model,speakers,true_unseen_mean,chao2_unseen_mean,chao2_mae,chao2_bias,jack1_mae,jack1_bias,chao2_ci_coverage,free1_true_missing_mean,chao2_free1_mae,chao2_free1_bias,self_mae,self_bias,chao2_better_than_self,chao2_worse_than_self,sign_p,abs_err_diff_ci
+claude,14,25.86,3.28,22.58,-22.58,20.86,-20.86,0.286,33.29,22.58,-22.58,27.43,-27.43,12,2,0.0129,"(-6.808571428571429, -2.494615384615384)"
+gpt,20,7.5,1.25,6.28,-6.25,5.2,-4.87,0.55,11.0,6.28,-6.25,10.25,8.35,12,7,0.3593,"(-7.946, -0.2255000000000001)"
+gemini,20,34.2,2.16,32.04,-32.04,29.47,-29.47,0.0,42.1,32.04,-32.04,41.35,-41.35,20,0,0.0,"(-11.624999999999998, -7.185)"
