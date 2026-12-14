@@ -5,8 +5,10 @@ Code, prompts, protocols, model outputs, metrics and synthetic dialogues for the
 
 ## Paper and citation
 
-The paper is archived on Zenodo at https://zenodo.org/records/25192344 with DOI 10.5281/zenodo.25192344, which resolves at https://doi.org/10.5281/zenodo.25192344.
-If you use this code or data, please cite it as:
+The paper is archived on Zenodo. DOI 10.5281/zenodo.25192343 always resolves to its latest version, https://doi.org/10.5281/zenodo.25192343.
+This code and data package is archived on Zenodo with DOI 10.5281/zenodo.25198447, https://doi.org/10.5281/zenodo.25198447,
+and mirrored at https://github.com/singularitylab-kr/llm-recall-completeness.
+If you use this code or data, please cite the paper and the package:
 
 ```bibtex
 @misc{park2026notallthere,
@@ -14,8 +16,17 @@ If you use this code or data, please cite it as:
   title     = {It Is Not All There: {LLM} Assistants Declare Their Recall of a User's History Complete Too Early},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.25192344},
-  url       = {https://doi.org/10.5281/zenodo.25192344}
+  doi       = {10.5281/zenodo.25192343},
+  url       = {https://doi.org/10.5281/zenodo.25192343}
+}
+
+@misc{park2026notallthere_data,
+  author    = {Park, Jae Hyun},
+  title     = {It Is Not All There: Code and Data},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25198447},
+  url       = {https://doi.org/10.5281/zenodo.25198447}
 }
 ```
 
@@ -59,6 +70,7 @@ Model outputs are not deterministic, so new calls will differ in detail from the
 | Table 4 and Section 4.6 (synthetic dialogues) | `scripts/synth_gen_v1.py`, `scripts/synth_run_v1.py`, `scripts/synth_analysis_v1.py` | `data/synthetic/`, `results/logs/synthetic/` | `results/analysis/synthetic_*.csv` |
 | Section 4.7, Appendix B and Table 8 (re-runs, stopping rules, fixed budgets) | `scripts/recapture_v1.py`, `scripts/stoprule_v1.py`, `scripts/more_turns_v1.py`, `scripts/fixed_budget_v1.py` | main logs | `results/analysis/recapture_*.csv`, `stoprule_*.csv`, `fixed_budget*.csv` |
 | Section 4.8 and Table 7 (judges, human check) | `scripts/crossjudge_v1.py`, `scripts/selfpref_v1.py` | `results/logs/crossjudge/` | `results/analysis/crossjudge_*.csv`, `results/human_check/` |
+| Section 4.2 and Appendix H (omission estimates in gold-fact units) | `scripts/unit_adjust_v1.py` | `results/metrics/{claude_main_v3,gpt_main,gemini_main}.csv` | `results/analysis/unit_adjust.csv` |
 | Tables 5, 6, 10, 13 and 14 (appendix) | `scripts/app_tables_v1.py`, `scripts/main_v3.py`, `scripts/stats_v2.py`, `scripts/outlen_v2.py`, `scripts/tokens_extra_v1.py` | metrics and token logs | `results/analysis/tokens_*.csv` |
 
 Each analysis script prints the SHA-256 of its inputs; `SHA256SUMS` lists every file in this release.
