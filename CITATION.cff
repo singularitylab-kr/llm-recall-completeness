@@ -8,7 +8,7 @@ authors:
     email: jaehyunpark.ai@gmail.com
     orcid: "https://orcid.org/0009-0007-2620-3278"
 date-released: 2026-12-14
-version: "1.1"
+version: "1.2"
 doi: 10.5281/zenodo.25198447
 url: "https://doi.org/10.5281/zenodo.25198447"
 repository-code: "https://github.com/singularitylab-kr/llm-recall-completeness"

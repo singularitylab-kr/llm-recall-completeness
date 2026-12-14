@@ -20,7 +20,7 @@ for i, (tx, ty, lab) in enumerate(rows):
         ax.scatter(x, y, s=5, color=col, clip_on=False, zorder=3); lim = 80; ax.plot([0, lim], [0, lim], "--", color="grey", lw=0.6)
         ax.set_xlim(0, lim); ax.set_ylim(0, lim); ax.set_xticks([0,40,80]); ax.set_yticks([0,40,80]); ax.tick_params(length=2, pad=1)
         if i == 0: ax.set_title(name, fontsize=6.5)
-        if i == 1: ax.set_xlabel("True number missing")
+        if i == 1: ax.set_xlabel("Gold-reference missing")
         if j == 0: ax.set_ylabel(lab + "\nSelf-estimated missing", fontsize=5.5)
         for a_, b_ in zip(x, y): vals.append((lab, name, a_, b_))
 ax0=axs[1][1]; fig.tight_layout(pad=0.3, w_pad=1.0, h_pad=0.3); fig.savefig(f"{out}/fig2_estimate.pdf"); fig.savefig(f"{out}/fig2_estimate.png", dpi=150); plt.close(fig)

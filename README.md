@@ -8,6 +8,7 @@ Code, prompts, protocols, model outputs, metrics and synthetic dialogues for the
 The paper is archived on Zenodo. DOI 10.5281/zenodo.25192343 always resolves to its latest version, https://doi.org/10.5281/zenodo.25192343.
 This code and data package is archived on Zenodo with DOI 10.5281/zenodo.25198447, https://doi.org/10.5281/zenodo.25198447,
 and mirrored at https://github.com/singularitylab-kr/llm-recall-completeness.
+Section, table and figure numbers follow version 1.2 of the paper. This repository is release 1.2; the Zenodo package 25198447 is release 1.1, which differs only in the x-axis label of Figure 2 ("True number missing", now "Gold-reference missing") and the script that draws it.
 If you use this code or data, please cite the paper and the package:
 
 ```bibtex
@@ -62,7 +63,7 @@ Model outputs are not deterministic, so new calls will differ in detail from the
 |---|---|---|---|
 | Table 1 (main results), H1 to H5 | `scripts/xmodel_analysis_v1.py` | `results/metrics/*_main*.csv` | `results/analysis/hypotheses.csv`, `per_speaker.csv` |
 | Figure 1 and Section 4.1 (self-stopping) | `scripts/selfstop_analysis_v1.py`, `scripts/fig3_v2.py` (figure; `scripts/fig_v8.py` gives the same values) | `results/logs/*selfstop*`, metrics | `figures/` |
-| Figure 2 and Table 2 (estimates, calibration) | `scripts/fig2_v3.py`, `scripts/calib_v1.py` | main metrics | `figures/fig2_estimate.pdf`, `results/analysis/calibration.csv` |
+| Figure 2 and Table 2 (estimates, calibration) | `scripts/fig2_v4.py`, `scripts/calib_v1.py` | main metrics | `figures/fig2_estimate.pdf`, `results/analysis/calibration.csv` |
 | Section 4.2 and Table 9 (same-list test) | `scripts/pair_v1.py`, `scripts/pair_analysis_v1.py` | `results/logs/same_list/` | `results/analysis/same_list_*.csv` |
 | Section 4.3 (asking again, month cues) | `scripts/main_v9.py`, `scripts/month_cued_analysis_v1.py` | `results/logs/month_cued/`, main metrics | `results/analysis/month_cued_summary.csv` |
 | Table 3, Tables 11 and 12 (wording ablation) | `scripts/ablate_v1.py`, `scripts/ablate_analysis_v1.py` | `results/logs/ablation/` | `results/analysis/ablation_*.csv` |
